@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173b2b">
+  <meta name="description" content="PhytoSense AI - plant health assistant">
+  <title>PhytoSense AI</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><img src="./assets/icon.svg" alt="" width="42" height="42"><div><h1>PhytoSense AI</h1><p>Plant health assistant</p></div></div>
+      <span class="status"><i></i> AI assistant</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">GROW HEALTHIER PLANTS</p>
+      <h2>Your plant-care companion.</h2>
+      <p>Ask questions about plant health, symptoms, pests, diseases, and practical care.</p>
+    </section>
+    <section class="workspace">
+      <div class="chat-head"><div><strong>Plant health chat</strong><small>AI guidance · Check important diagnoses with a local expert</small></div><button id="clearBtn" class="quiet" type="button">Clear chat</button></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="bubble assistant"><b>PhytoSense</b><p>Hello! Tell me what is happening with your plant, or upload a clear photo of the affected leaf.</p></article>
+      </div>
+      <div class="upload-row"><label class="upload" for="imageInput">＋ Add plant photo</label><input id="imageInput" type="file" accept="image/*"><span id="fileName">No image selected</span></div>
+      <form id="chatForm" class="composer">
+        <textarea id="messageInput" rows="2" placeholder="Describe the plant or ask a question..." required></textarea>
+        <button id="sendBtn" type="submit">Send</button>
+      </form>
+      <p class="disclaimer">AI suggestions are informational and may be wrong. Avoid applying pesticides or treatments without confirming the diagnosis.</p>
+    </section>
+    <footer>PhytoSense AI · Built for plant-health learning</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
